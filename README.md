@@ -5,6 +5,9 @@ This project is a major evolution of the original **File-Downloader** repository
 console-based workflow with a responsive graphical interface, safe concurrency, and advanced
 download management.
 
+<img width="1150" height="795" alt="image" src="https://github.com/user-attachments/assets/70c053bc-acb0-4f09-9abc-f9419fa709fb" />
+
+
 The original repository is preserved for history and attribution:
 https://github.com/Cr0mb/File-Downloader/
 
@@ -41,13 +44,6 @@ https://github.com/Cr0mb/File-Downloader/
   - Clear finished
 - Double-click to open completed downloads
 - Detailed logging to `download_log.txt`
-
----
-
-## Screenshots
-
-<img width="1150" height="795" alt="image" src="https://github.com/user-attachments/assets/70c053bc-acb0-4f09-9abc-f9419fa709fb" />
-
 
 ---
 
